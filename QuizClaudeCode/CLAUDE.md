@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 O repositório contém por enquanto apenas o `prd.md`, que é a fonte da verdade: requisitos, regras do quiz, formatos de dados, critérios de aceite e o plano de construção em 8 etapas (seção 8). Conclua e verifique cada etapa antes de iniciar a seguinte. Ao criar código, siga a estrutura da seção 6.2 do PRD e atualize este arquivo quando os comandos ou a arquitetura deixarem de ser apenas planejados.
 
+O repositório Git (`VanGaigher/Claude-Code-Projects`) tem a raiz na pasta `Trilha Claude Code/`, e o quiz fica na subpasta `QuizClaudeCode/`. Os comandos `npm` rodam a partir de `QuizClaudeCode/`, e na Vercel o Root Directory é `QuizClaudeCode`. O remoto usa o alias SSH `github-pessoal`, e o e-mail dos commits está configurado só neste repositório.
+
 Todo o texto voltado ao usuário, os comentários e a documentação ficam em português do Brasil. Os nomes de recursos do Claude Code continuam em inglês (hooks, skills, subagents).
 
 ## Comandos (planejados, seção 6.6 do PRD)
