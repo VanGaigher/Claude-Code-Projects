@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 
 import { opcoesDeExecucao, erroDeAmbiente } from '../scripts/sincronizar-perguntas.mjs';
+import { aplicarArquivoEnv } from '../scripts/ambiente.mjs';
 
 const vercel = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url), 'utf8'));
 const raiz = (caminho) => new URL(`../${caminho}`, import.meta.url);
@@ -37,6 +38,31 @@ describe('vercel.json', () => {
     assert.equal(csp['frame-ancestors'], "'none'");
     assert.equal(headers['X-Content-Type-Options'], 'nosniff');
     assert.equal(headers['Referrer-Policy'], 'strict-origin-when-cross-origin');
+  });
+});
+
+describe('versão do Node', () => {
+  test('package.json fixa o Node 24, a versão em que tudo foi testado', () => {
+    const pacote = JSON.parse(readFileSync(raiz('package.json'), 'utf8'));
+    // A Vercel lê engines.node; ">=22" faria a produção usar a versão maior mais recente.
+    assert.equal(pacote.engines.node, '24.x');
+  });
+});
+
+describe('aplicarArquivoEnv', () => {
+  test('o valor do arquivo prevalece sobre o que já está exportado no terminal', () => {
+    const env = { SUPABASE_URL: 'https://terminal.supabase.co', OUTRA: 'mantida' };
+    const aplicadas = aplicarArquivoEnv('# comentário\nSUPABASE_URL=https://arquivo.supabase.co\nQUIZ_AMBIENTE=desenvolvimento\n', env);
+    assert.deepEqual(aplicadas.sort(), ['QUIZ_AMBIENTE', 'SUPABASE_URL']);
+    assert.equal(env.SUPABASE_URL, 'https://arquivo.supabase.co');
+    assert.equal(env.QUIZ_AMBIENTE, 'desenvolvimento');
+    assert.equal(env.OUTRA, 'mantida');
+  });
+
+  test('variáveis que o arquivo não define continuam como estão', () => {
+    const env = { SUPABASE_SECRET_KEY: 'do-terminal' };
+    aplicarArquivoEnv('SUPABASE_URL=https://arquivo.supabase.co\n', env);
+    assert.equal(env.SUPABASE_SECRET_KEY, 'do-terminal');
   });
 });
 

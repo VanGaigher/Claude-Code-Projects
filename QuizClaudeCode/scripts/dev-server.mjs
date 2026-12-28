@@ -5,16 +5,17 @@
 // Uso: npm run dev (porta 3000; outra porta com PORT=4000 npm run dev)
 
 import { createServer } from 'node:http';
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { readFile, stat } from 'node:fs/promises';
 import { extname, join, normalize, resolve, sep } from 'node:path';
 import { Readable } from 'node:stream';
 import { fileURLToPath } from 'node:url';
 import { tratar } from '../api/eventos.js';
+import { carregarArquivoEnv } from './ambiente.mjs';
 
 const RAIZ = resolve(fileURLToPath(new URL('../public', import.meta.url)));
 const ARQUIVO_ENV = fileURLToPath(new URL('../.env.local', import.meta.url));
-if (existsSync(ARQUIVO_ENV)) process.loadEnvFile(ARQUIVO_ENV);
+carregarArquivoEnv(ARQUIVO_ENV); // o .env.local prevalece sobre o terminal
 const PORTA = Number(process.env.PORT) || 3000;
 
 const TIPOS = {

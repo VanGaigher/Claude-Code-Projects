@@ -5,11 +5,12 @@
 //   npm run sincronizar-perguntas -- --producao    produção: lê só o .env.producao.local (nunca o .env.local)
 //                                                  e exige as 60 perguntas aprovadas
 
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { configuracaoDoAmbiente, criarClienteSupabase } from '../lib/supabase.js';
 import { validarBanco } from './validar-perguntas.mjs';
+import { carregarArquivoEnv } from './ambiente.mjs';
 
 /**
  * Escolhe o ambiente e o arquivo de credenciais. Com --producao, o .env.local (de
@@ -57,7 +58,7 @@ export function planejarSincronizacao(banco, existentes, agora) {
 async function executar() {
   const { producao, arquivoEnv } = opcoesDeExecucao(process.argv);
   const caminhoEnv = fileURLToPath(new URL(`../${arquivoEnv}`, import.meta.url));
-  if (existsSync(caminhoEnv)) process.loadEnvFile(caminhoEnv);
+  carregarArquivoEnv(caminhoEnv); // o arquivo prevalece sobre o terminal
   const erro = erroDeAmbiente(producao, process.env.QUIZ_AMBIENTE);
   if (erro) {
     console.error(erro);
@@ -69,12 +70,11 @@ async function executar() {
     console.error(`Faltam SUPABASE_URL e SUPABASE_SECRET_KEY (no ${arquivoEnv} ou no ambiente).`);
     process.exit(1);
   }
-  const desenvolvimento = !producao;
 
   const banco = JSON.parse(readFileSync(new URL('../public/data/perguntas.json', import.meta.url), 'utf8'));
-  const erros = validarBanco(banco, { publicacao: !desenvolvimento });
+  const erros = validarBanco(banco, { publicacao: producao });
   if (erros.length > 0) {
-    console.error(`O banco tem ${erros.length} erro(s); rode npm run validar${desenvolvimento ? '' : ' -- --publicacao'}. Nada foi gravado.`);
+    console.error(`O banco tem ${erros.length} erro(s); rode npm run validar${producao ? ' -- --publicacao' : ''}. Nada foi gravado.`);
     process.exit(1);
   }
 
@@ -90,7 +90,7 @@ async function executar() {
     });
   }
 
-  const ambiente = desenvolvimento ? 'desenvolvimento' : 'PRODUÇÃO';
+  const ambiente = producao ? 'PRODUÇÃO' : 'desenvolvimento';
   console.log(`${new URL(configuracao.url).host} (${ambiente}): ${linhas.length} perguntas gravadas, ${removidas.length} marcadas como removidas.`);
 }
 

@@ -43,6 +43,7 @@ Fluxo de registro: o navegador gera um `participanteId` anônimo (`crypto.random
 ## Regras que não são óbvias
 
 - Recusas de evento no SQL usam o SQLSTATE `QZ001` (a mensagem vira o `motivo` devolvido à API); qualquer outro erro vira "erro ao gravar o evento". Com status 200 ou 400 o navegador tira o lote da fila; com erro de rede ou 5xx, mantém.
+- Os scripts (`dev`, `simular`, `sincronizar-perguntas`) carregam o `.env.local` ou o `.env.producao.local` com `scripts/ambiente.mjs`, em que o valor do arquivo prevalece sobre o terminal; não volte a usar `process.loadEnvFile`, que deixa uma variável exportada desviar a gravação para outro banco. O `package.json` fixa `engines.node` em `24.x`, porque a Vercel usa esse campo e `>=22` a levaria para a versão maior mais recente, não testada.
 - O navegador nunca acessa o Supabase. A chave secreta só existe nas variáveis de ambiente da Vercel e no `.env.local`.
 - `correta`, `acertos` e `aprovada` são sempre calculados no servidor; a nota nunca vem do cliente.
 - Dados do JSON entram no DOM só por `textContent`, nunca por `innerHTML`. A CSP é `'self'`, então não use CDN nem recursos externos.

@@ -6,7 +6,7 @@ A especificação completa está em [`prd.md`](prd.md).
 
 ## Requisitos
 
-- Node.js 22 ou superior (sem pacotes npm, sem build)
+- Node.js 24 (a mesma versão fixada no `package.json` para a Vercel; sem pacotes npm, sem build)
 - Para o registro: um projeto no Supabase com as migrações de `supabase/migrations/` aplicadas
 
 ## Configuração local

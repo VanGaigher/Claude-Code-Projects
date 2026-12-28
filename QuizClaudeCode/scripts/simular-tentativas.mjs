@@ -5,17 +5,18 @@
 // Uso: npm run simular [-- --participantes 40 --semente 1]
 // Só roda com QUIZ_AMBIENTE=desenvolvimento (no .env.local ou no ambiente).
 
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { randomUUID } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 
+import { carregarArquivoEnv } from './ambiente.mjs';
 import { tratarRequisicao, LIMITES } from '../lib/eventos.js';
 import { configuracaoDoAmbiente, criarClienteSupabase, criarRegistrador } from '../lib/supabase.js';
 import { sortearTentativa, indexarPerguntas, FASES, ACERTOS_PARA_APROVAR } from '../public/js/quiz.js';
 
 const ARQUIVO_ENV = fileURLToPath(new URL('../.env.local', import.meta.url));
-if (existsSync(ARQUIVO_ENV)) process.loadEnvFile(ARQUIVO_ENV);
+carregarArquivoEnv(ARQUIVO_ENV); // o .env.local prevalece sobre o terminal
 
 if (process.env.QUIZ_AMBIENTE !== 'desenvolvimento') {
   console.error('Recusado: defina QUIZ_AMBIENTE=desenvolvimento. Simulações nunca vão para a produção.');
