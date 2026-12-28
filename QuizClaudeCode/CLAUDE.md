@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 O `prd.md` é a fonte da verdade: requisitos, regras do quiz, formatos de dados, critérios de aceite e o plano de construção em 8 etapas (seção 8). Conclua e verifique cada etapa antes de iniciar a seguinte. Ao criar código, siga a estrutura da seção 6.2 do PRD e atualize este arquivo quando os comandos ou a arquitetura deixarem de ser apenas planejados.
 
-Etapas 1 a 4 concluídas: regras com testes, as 4 telas e o registro no Supabase (migrações aplicadas no projeto de desenvolvimento, que contém dados simulados). O `public/data/perguntas.json` ainda é provisório: além dos 6 exemplos da seção 5.4, tem 54 perguntas fictícias (prefixo `ficticia-`, que dizem a resposta esperada no próprio texto para facilitar o teste manual) e será substituído na etapa 5.
+Etapas 1 a 5 concluídas: regras com testes, as 4 telas, o registro no Supabase (migrações aplicadas no projeto de desenvolvimento, que contém dados simulados) e as 60 perguntas reais em `public/data/perguntas.json`, todas com `"status": "rascunho"`. A próxima é a etapa 6, de revisão humana pelo `docs/revisao-perguntas.md`. O `docs/evidencias-perguntas.json` guarda, para cada pergunta, a página em inglês e o trecho literal que comprova a resposta; o `gerar-revisao.mjs` o lê. Ao mudar uma pergunta, atualize também a evidência e rode `npm run revisao`.
 
 O repositório Git (`VanGaigher/Claude-Code-Projects`) tem a raiz na pasta `Trilha Claude Code/`, e o quiz fica na subpasta `QuizClaudeCode/`. Os comandos `npm` rodam a partir de `QuizClaudeCode/`, e na Vercel o Root Directory é `QuizClaudeCode`. O remoto usa o alias SSH `github-pessoal`, e o e-mail dos commits está configurado só neste repositório.
 
@@ -14,7 +14,7 @@ Todo o texto voltado ao usuário, os comentários e a documentação ficam em po
 
 ## Comandos (seção 6.6 do PRD)
 
-Já funcionam: `npm test`, `npm run dev` (http://localhost:3000, com os headers de segurança da produção; sem `SUPABASE_URL` e `SUPABASE_SECRET_KEY` no `.env.local`, a API responde 503 e os eventos ficam na fila) e `npm run simular` (aceita `-- --participantes N --semente S`). Os demais são planejados. As migrações de `supabase/migrations/` são aplicadas em ordem no SQL Editor do Supabase e podem ser reaplicadas; `supabase/consultas-exemplo.sql` traz consultas prontas sobre as views.
+Já funcionam: `npm test`, `npm run validar`, `npm run revisao`, `npm run sincronizar-perguntas` (fora de `QUIZ_AMBIENTE=desenvolvimento` exige `-- --producao` e as 60 aprovadas; marca como `removida` o que saiu do JSON), `npm run dev` (http://localhost:3000, com os headers de segurança da produção; sem `SUPABASE_URL` e `SUPABASE_SECRET_KEY` no `.env.local`, a API responde 503 e os eventos ficam na fila) e `npm run simular` (aceita `-- --participantes N --semente S`). As migrações de `supabase/migrations/` são aplicadas em ordem no SQL Editor do Supabase e podem ser reaplicadas; `supabase/consultas-exemplo.sql` traz consultas prontas sobre as views.
 
 ```bash
 npm test                                  # todos os testes (node --test)
@@ -48,7 +48,7 @@ Fluxo de registro: o navegador gera um `participanteId` anônimo (`crypto.random
 - Dados do JSON entram no DOM só por `textContent`, nunca por `innerHTML`. A CSP é `'self'`, então não use CDN nem recursos externos.
 - Nada pode indicar acerto ou erro antes do fim da fase, nem por cor, som ou animação.
 - Sorteio: 10 perguntas por tentativa, 2 por tema, de 4 a 6 verdadeiras. A 2ª tentativa usa as 10 perguntas que não saíram na 1ª. A aprovação exige 8 acertos em 10, e uma fase aprovada não volta a ser bloqueada (seção 4.3).
-- Perguntas: escreva a partir da documentação oficial lida no momento (`https://code.claude.com/docs/en/<página>.md`), e não de memória. No campo `fonte`, use o link em português (`/docs/pt/<página>`). Os IDs são estáveis, e as perguntas entram com `"status": "rascunho"`.
+- Perguntas: escreva a partir da documentação oficial lida no momento (`https://code.claude.com/docs/en/<página>.md`), e não de memória. No campo `fonte`, use o link em português (`/docs/pt/<página>`). Os IDs são estáveis, e as perguntas entram com `"status": "rascunho"`. Afirmação e explicação são texto puro (vão para o DOM por `textContent`): o validador recusa crase, asterisco e os sinais de menor e maior.
 
 ## Paradas obrigatórias
 

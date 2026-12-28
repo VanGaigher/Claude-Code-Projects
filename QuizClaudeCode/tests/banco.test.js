@@ -3,11 +3,15 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
 import { sortearTentativa, validarComposicao } from '../public/js/quiz.js';
+import { validarBanco } from '../scripts/validar-perguntas.mjs';
 import { criarRng } from './ajudantes.js';
 
 const banco = JSON.parse(readFileSync(new URL('../public/data/perguntas.json', import.meta.url), 'utf8'));
 
-// Verificação mínima do banco publicado. O validador completo é o scripts/validar-perguntas.mjs (etapa 5).
+test('perguntas.json passa no validador (npm run validar)', () => {
+  assert.deepEqual(validarBanco(banco), []);
+});
+
 test('perguntas.json permite sortear tentativas válidas nas 3 fases', () => {
   assert.equal(banco.perguntas.length, 60);
   assert.equal(new Set(banco.perguntas.map((p) => p.id)).size, 60);
