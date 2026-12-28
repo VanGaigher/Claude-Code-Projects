@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 O `prd.md` é a fonte da verdade: requisitos, regras do quiz, formatos de dados, critérios de aceite e o plano de construção em 8 etapas (seção 8). Conclua e verifique cada etapa antes de iniciar a seguinte. Ao criar código, siga a estrutura da seção 6.2 do PRD e atualize este arquivo quando os comandos ou a arquitetura deixarem de ser apenas planejados.
 
-Etapas 1 a 3 concluídas: regras com testes e as 4 telas. O `public/data/perguntas.json` ainda é provisório: além dos 6 exemplos da seção 5.4, tem 54 perguntas fictícias (prefixo `ficticia-`, que dizem a resposta esperada no próprio texto para facilitar o teste manual) e será substituído na etapa 5. O registro (`registrar()` em `app.js`) ainda não envia nada; a etapa 4 o liga a `registro.js`, e o `dev-server.mjs` responde 503 em `/api/eventos` até lá.
+Etapas 1 a 4 concluídas: regras com testes, as 4 telas e o registro no Supabase (migrações aplicadas no projeto de desenvolvimento, que contém dados simulados). O `public/data/perguntas.json` ainda é provisório: além dos 6 exemplos da seção 5.4, tem 54 perguntas fictícias (prefixo `ficticia-`, que dizem a resposta esperada no próprio texto para facilitar o teste manual) e será substituído na etapa 5.
 
 O repositório Git (`VanGaigher/Claude-Code-Projects`) tem a raiz na pasta `Trilha Claude Code/`, e o quiz fica na subpasta `QuizClaudeCode/`. Os comandos `npm` rodam a partir de `QuizClaudeCode/`, e na Vercel o Root Directory é `QuizClaudeCode`. O remoto usa o alias SSH `github-pessoal`, e o e-mail dos commits está configurado só neste repositório.
 
@@ -14,7 +14,7 @@ Todo o texto voltado ao usuário, os comentários e a documentação ficam em po
 
 ## Comandos (seção 6.6 do PRD)
 
-Já funcionam: `npm test` e `npm run dev` (http://localhost:3000, com os headers de segurança da produção). Os demais são planejados.
+Já funcionam: `npm test`, `npm run dev` (http://localhost:3000, com os headers de segurança da produção; sem `SUPABASE_URL` e `SUPABASE_SECRET_KEY` no `.env.local`, a API responde 503 e os eventos ficam na fila) e `npm run simular` (aceita `-- --participantes N --semente S`). Os demais são planejados. As migrações de `supabase/migrations/` são aplicadas em ordem no SQL Editor do Supabase e podem ser reaplicadas; `supabase/consultas-exemplo.sql` traz consultas prontas sobre as views.
 
 ```bash
 npm test                                  # todos os testes (node --test)
@@ -42,6 +42,7 @@ Fluxo de registro: o navegador gera um `participanteId` anônimo (`crypto.random
 
 ## Regras que não são óbvias
 
+- Recusas de evento no SQL usam o SQLSTATE `QZ001` (a mensagem vira o `motivo` devolvido à API); qualquer outro erro vira "erro ao gravar o evento". Com status 200 ou 400 o navegador tira o lote da fila; com erro de rede ou 5xx, mantém.
 - O navegador nunca acessa o Supabase. A chave secreta só existe nas variáveis de ambiente da Vercel e no `.env.local`.
 - `correta`, `acertos` e `aprovada` são sempre calculados no servidor; a nota nunca vem do cliente.
 - Dados do JSON entram no DOM só por `textContent`, nunca por `innerHTML`. A CSP é `'self'`, então não use CDN nem recursos externos.

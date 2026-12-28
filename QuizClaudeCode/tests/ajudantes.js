@@ -80,3 +80,9 @@ export function tentativaFinalizada(ids, banco, acertos, data) {
     })),
   };
 }
+
+/** UUIDs determinísticos e válidos (formato v4), para os testes do registro e da API. */
+export function criarGeradorUuid(prefixo = 0) {
+  let n = 0;
+  return () => `${String(prefixo).padStart(8, '0')}-0000-4000-8000-${String(++n).padStart(12, '0')}`;
+}

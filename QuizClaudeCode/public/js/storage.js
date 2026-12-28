@@ -101,16 +101,23 @@ export function normalizar(dados, banco, gerarId) {
     progresso: {
       versao: VERSAO,
       participanteId: dados.participanteId,
-      registro:
-        ehObjeto(dados.registro) && typeof dados.registro.ativo === 'boolean'
-          ? { ativo: dados.registro.ativo }
-          : { ativo: true },
+      registro: normalizarRegistro(dados.registro),
       fases: dados.fases,
       emAndamento,
-      filaEnvio: Array.isArray(dados.filaEnvio) ? dados.filaEnvio : [],
+      filaEnvio: Array.isArray(dados.filaEnvio)
+        ? dados.filaEnvio.filter((evento) => ehObjeto(evento) && typeof evento.id === 'string')
+        : [],
     },
     descartada,
   };
+}
+
+// tentativaIgnorada: tentativa em andamento quando o registro foi reativado (fica sem registro).
+function normalizarRegistro(registro) {
+  if (!ehObjeto(registro) || typeof registro.ativo !== 'boolean') return { ativo: true };
+  return registro.ativo && typeof registro.tentativaIgnorada === 'string'
+    ? { ativo: true, tentativaIgnorada: registro.tentativaIgnorada }
+    : { ativo: registro.ativo };
 }
 
 function estruturaValida(dados) {

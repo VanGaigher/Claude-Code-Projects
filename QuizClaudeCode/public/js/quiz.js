@@ -7,6 +7,8 @@ export const PERGUNTAS_POR_TEMA = 2;
 export const MIN_VERDADEIRAS = 4;
 export const MAX_VERDADEIRAS = 6;
 export const ACERTOS_PARA_APROVAR = 8;
+/** Limite de trocas de opção aceito pela API; acima disso, o evento informa 50. */
+export const MAX_TROCAS_REGISTRADAS = 50;
 
 const MAX_SORTEIOS = 1000;
 
@@ -208,7 +210,7 @@ export function confirmarResposta(progresso, resposta, agora) {
     perguntaId: atual.perguntas[atual.indice],
     posicao: atual.indice + 1,
     resposta,
-    trocas: atual.trocas,
+    trocas: Math.min(atual.trocas, MAX_TROCAS_REGISTRADAS),
     tempoMs: Number.isFinite(tempoMs) ? tempoMs : null,
   };
   const emAndamento = {

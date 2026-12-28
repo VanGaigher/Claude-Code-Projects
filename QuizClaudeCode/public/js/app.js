@@ -19,6 +19,7 @@ import {
 } from './quiz.js';
 import { nivelAlcancado, resultadoPorTema } from './diagnostico.js';
 import { criarArmazenamento, carregar, salvar, recomecar } from './storage.js';
+import { criarRegistro, criarEnvioPorFetch, dispositivoPorLargura } from './registro.js';
 import { mostrar, formatarData, telaInicio, telaPergunta, telaResultado, telaDiagnostico, telaErro } from './ui.js';
 
 const URL_PERGUNTAS = 'data/perguntas.json';
@@ -64,17 +65,23 @@ async function iniciar() {
   let gravacaoOk = armazenamento.disponivel;
   let ultimoResultado = null;
 
-  // ---- Registro de interação: implementado na etapa 4 (registro.js). -------------------------
-  function registrar(tipo, campos) {
-    if (!progresso.registro.ativo) return;
-    void tipo;
-    void campos;
-  }
-
   function atualizar(novo) {
     progresso = novo;
     gravacaoOk = salvar(armazenamento, progresso) && armazenamento.disponivel;
   }
+
+  // ---- Registro de interação (registro.js): nunca bloqueia o quiz. ---------------------------
+  const registro = criarRegistro({
+    obterProgresso: () => progresso,
+    atualizar,
+    enviarLote: criarEnvioPorFetch(),
+    gerarId,
+    agora,
+    log: (mensagem) => console.warn(mensagem),
+  });
+  const registrar = (tipo, campos) => registro.registrar(tipo, campos);
+  window.addEventListener('pagehide', () => registro.enviarAoSair());
+  window.addEventListener('online', () => registro.retomar());
 
   if (descartada) registrar('tentativa_descartada', descartada);
   if (progresso.emAndamento) {
@@ -83,6 +90,8 @@ async function iniciar() {
   } else {
     atualizar(progresso);
   }
+  // Envia o que ficou na fila da visita anterior.
+  registro.enviar();
 
   // ---- Telas -------------------------------------------------------------------------------------
 
@@ -108,7 +117,7 @@ async function iniciar() {
           },
           jogarFase,
           verDiagnostico: irParaDiagnostico,
-          alternarRegistro: (ativo) => atualizar({ ...progresso, registro: { ativo } }),
+          alternarRegistro: (ativo) => registro.alternar(ativo),
           recomecar: pedirRecomeco,
           saibaMais: () => document.getElementById('dialogo-saiba-mais').showModal(),
         }),
@@ -138,7 +147,13 @@ async function iniciar() {
     }
     const tentativaId = gerarId();
     atualizar(iniciarTentativa(progresso, { tentativaId, fase, perguntas, agora: agora() }));
-    registrar('tentativa_iniciada', { tentativaId, fase, perguntas, versaoBanco: banco.versao });
+    registrar('tentativa_iniciada', {
+      tentativaId,
+      fase,
+      perguntas,
+      versaoBanco: banco.versao,
+      dispositivo: dispositivoPorLargura(window.innerWidth),
+    });
     irParaPergunta();
   }
 
@@ -154,7 +169,6 @@ async function iniciar() {
     );
     mostrar(raiz, { ...tela, focar });
   }
-
 
   function confirmar(valor) {
     const confirmado = confirmarResposta(progresso, valor, agora());
