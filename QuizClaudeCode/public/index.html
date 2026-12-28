@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Claude Code</title>
+  <meta name="description" content="Quiz de verdadeiro ou falso sobre o Claude Code, em 3 fases, com gabarito comentado e diagnóstico por tema.">
+  <meta name="theme-color" content="#12203a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <main id="conteudo" class="conteudo" tabindex="-1">
+    <p class="carregando">Carregando o quiz…</p>
+    <noscript><p>O quiz precisa de JavaScript para funcionar.</p></noscript>
+  </main>
+
+  <footer class="rodape">
+    <p>Projeto educacional independente, sem vínculo oficial com a Anthropic.</p>
+    <p id="revisao-perguntas"></p>
+  </footer>
+
+  <dialog id="dialogo-saiba-mais" class="dialogo" aria-labelledby="titulo-saiba-mais">
+    <h2 id="titulo-saiba-mais">O que é registrado</h2>
+    <p>Para melhorar o quiz, cada resposta é enviada a um banco de dados de forma anônima.</p>
+    <h3>O que é gravado</h3>
+    <ul>
+      <li>Um identificador aleatório criado no seu navegador, sem ligação com quem você é.</li>
+      <li>As perguntas sorteadas, as respostas confirmadas, a nota e se a fase foi aprovada.</li>
+      <li>O tempo até confirmar cada resposta e quantas vezes você trocou de opção.</li>
+      <li>O tipo de aparelho (celular, tablet ou computador), deduzido da largura da tela.</li>
+    </ul>
+    <h3>O que não é gravado</h3>
+    <ul>
+      <li>Nome, e-mail, endereço IP ou qualquer dado pessoal.</li>
+      <li>Cookies, rastreadores ou ferramentas de análise de terceiros.</li>
+    </ul>
+    <p>Marque “Não registrar minhas respostas” para parar o envio a qualquer momento. Se voltar a desmarcar, o registro recomeça na próxima fase que você iniciar.</p>
+    <form method="dialog" class="dialogo-acoes">
+      <button class="botao botao-principal" value="fechar">Entendi</button>
+    </form>
+  </dialog>
+
+  <dialog id="dialogo-recomecar" class="dialogo" aria-labelledby="titulo-recomecar">
+    <h2 id="titulo-recomecar">Recomeçar do zero?</h2>
+    <p>Todo o seu progresso neste navegador será apagado: fases concluídas, notas e a fase em andamento. Essa ação não pode ser desfeita.</p>
+    <form method="dialog" class="dialogo-acoes">
+      <button class="botao botao-secundario" value="cancelar">Cancelar</button>
+      <button class="botao botao-perigo" value="confirmar">Apagar e recomeçar</button>
+    </form>
+  </dialog>
+</body>
+</html>

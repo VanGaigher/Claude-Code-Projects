@@ -4,13 +4,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Estado do projeto
 
-O repositório contém por enquanto apenas o `prd.md`, que é a fonte da verdade: requisitos, regras do quiz, formatos de dados, critérios de aceite e o plano de construção em 8 etapas (seção 8). Conclua e verifique cada etapa antes de iniciar a seguinte. Ao criar código, siga a estrutura da seção 6.2 do PRD e atualize este arquivo quando os comandos ou a arquitetura deixarem de ser apenas planejados.
+O `prd.md` é a fonte da verdade: requisitos, regras do quiz, formatos de dados, critérios de aceite e o plano de construção em 8 etapas (seção 8). Conclua e verifique cada etapa antes de iniciar a seguinte. Ao criar código, siga a estrutura da seção 6.2 do PRD e atualize este arquivo quando os comandos ou a arquitetura deixarem de ser apenas planejados.
+
+Etapas 1 a 3 concluídas: regras com testes e as 4 telas. O `public/data/perguntas.json` ainda é provisório: além dos 6 exemplos da seção 5.4, tem 54 perguntas fictícias (prefixo `ficticia-`, que dizem a resposta esperada no próprio texto para facilitar o teste manual) e será substituído na etapa 5. O registro (`registrar()` em `app.js`) ainda não envia nada; a etapa 4 o liga a `registro.js`, e o `dev-server.mjs` responde 503 em `/api/eventos` até lá.
 
 O repositório Git (`VanGaigher/Claude-Code-Projects`) tem a raiz na pasta `Trilha Claude Code/`, e o quiz fica na subpasta `QuizClaudeCode/`. Os comandos `npm` rodam a partir de `QuizClaudeCode/`, e na Vercel o Root Directory é `QuizClaudeCode`. O remoto usa o alias SSH `github-pessoal`, e o e-mail dos commits está configurado só neste repositório.
 
 Todo o texto voltado ao usuário, os comentários e a documentação ficam em português do Brasil. Os nomes de recursos do Claude Code continuam em inglês (hooks, skills, subagents).
 
-## Comandos (planejados, seção 6.6 do PRD)
+## Comandos (seção 6.6 do PRD)
+
+Já funcionam: `npm test` e `npm run dev` (http://localhost:3000, com os headers de segurança da produção). Os demais são planejados.
 
 ```bash
 npm test                                  # todos os testes (node --test)

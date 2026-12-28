@@ -1,0 +1,628 @@
+{
+  "versao": 1,
+  "atualizadoEm": "2026-12-28",
+  "temas": [
+    {
+      "id": "conceitos",
+      "nome": "Conceitos e valor"
+    },
+    {
+      "id": "uso",
+      "nome": "Uso no dia a dia"
+    },
+    {
+      "id": "contexto",
+      "nome": "Contexto e memória"
+    },
+    {
+      "id": "extensoes",
+      "nome": "Extensões e automação"
+    },
+    {
+      "id": "seguranca",
+      "nome": "Segurança e permissões"
+    }
+  ],
+  "perguntas": [
+    {
+      "id": "f1-conceitos-01",
+      "fase": 1,
+      "tema": "conceitos",
+      "afirmacao": "O Claude Code pode ser usado no terminal, em editores de código, em um aplicativo para computador e no navegador.",
+      "resposta": true,
+      "explicacao": "Ele está disponível em diferentes ambientes, e a pessoa escolhe o que combina melhor com sua forma de trabalhar.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "f1-conceitos-02",
+      "fase": 1,
+      "tema": "conceitos",
+      "afirmacao": "O Claude Code só sugere trechos de código; cabe à pessoa copiar o texto e alterar os arquivos.",
+      "resposta": false,
+      "explicacao": "Além de sugerir, ele lê o projeto, edita arquivos e executa comandos.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-conceitos-01",
+      "fase": 1,
+      "tema": "conceitos",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Conceitos e valor\" na fase 1. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-conceitos-02",
+      "fase": 1,
+      "tema": "conceitos",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Conceitos e valor\" na fase 1. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-uso-01",
+      "fase": 1,
+      "tema": "uso",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Uso no dia a dia\" na fase 1. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-uso-02",
+      "fase": 1,
+      "tema": "uso",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Uso no dia a dia\" na fase 1. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-uso-03",
+      "fase": 1,
+      "tema": "uso",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Uso no dia a dia\" na fase 1. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-uso-04",
+      "fase": 1,
+      "tema": "uso",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 4 de \"Uso no dia a dia\" na fase 1. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-contexto-01",
+      "fase": 1,
+      "tema": "contexto",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Contexto e memória\" na fase 1. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-contexto-02",
+      "fase": 1,
+      "tema": "contexto",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Contexto e memória\" na fase 1. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-contexto-03",
+      "fase": 1,
+      "tema": "contexto",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Contexto e memória\" na fase 1. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-contexto-04",
+      "fase": 1,
+      "tema": "contexto",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 4 de \"Contexto e memória\" na fase 1. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-extensoes-01",
+      "fase": 1,
+      "tema": "extensoes",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Extensões e automação\" na fase 1. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-extensoes-02",
+      "fase": 1,
+      "tema": "extensoes",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Extensões e automação\" na fase 1. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-extensoes-03",
+      "fase": 1,
+      "tema": "extensoes",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Extensões e automação\" na fase 1. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-extensoes-04",
+      "fase": 1,
+      "tema": "extensoes",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 4 de \"Extensões e automação\" na fase 1. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-seguranca-01",
+      "fase": 1,
+      "tema": "seguranca",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Segurança e permissões\" na fase 1. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-seguranca-02",
+      "fase": 1,
+      "tema": "seguranca",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Segurança e permissões\" na fase 1. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-seguranca-03",
+      "fase": 1,
+      "tema": "seguranca",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Segurança e permissões\" na fase 1. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f1-seguranca-04",
+      "fase": 1,
+      "tema": "seguranca",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 4 de \"Segurança e permissões\" na fase 1. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-conceitos-01",
+      "fase": 2,
+      "tema": "conceitos",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Conceitos e valor\" na fase 2. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-conceitos-02",
+      "fase": 2,
+      "tema": "conceitos",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Conceitos e valor\" na fase 2. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-conceitos-03",
+      "fase": 2,
+      "tema": "conceitos",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Conceitos e valor\" na fase 2. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-conceitos-04",
+      "fase": 2,
+      "tema": "conceitos",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 4 de \"Conceitos e valor\" na fase 2. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-uso-01",
+      "fase": 2,
+      "tema": "uso",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Uso no dia a dia\" na fase 2. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-uso-02",
+      "fase": 2,
+      "tema": "uso",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Uso no dia a dia\" na fase 2. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-uso-03",
+      "fase": 2,
+      "tema": "uso",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Uso no dia a dia\" na fase 2. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-uso-04",
+      "fase": 2,
+      "tema": "uso",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 4 de \"Uso no dia a dia\" na fase 2. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "f2-contexto-01",
+      "fase": 2,
+      "tema": "contexto",
+      "afirmacao": "As instruções do CLAUDE.md funcionam como uma configuração obrigatória, capaz de bloquear ações do Claude.",
+      "resposta": false,
+      "explicacao": "O CLAUDE.md é tratado como contexto e orienta o comportamento. Para bloquear uma ação, use um hook PreToolUse.",
+      "fonte": "https://code.claude.com/docs/pt/memory",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-contexto-01",
+      "fase": 2,
+      "tema": "contexto",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Contexto e memória\" na fase 2. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-contexto-02",
+      "fase": 2,
+      "tema": "contexto",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Contexto e memória\" na fase 2. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-contexto-03",
+      "fase": 2,
+      "tema": "contexto",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Contexto e memória\" na fase 2. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-extensoes-01",
+      "fase": 2,
+      "tema": "extensoes",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Extensões e automação\" na fase 2. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-extensoes-02",
+      "fase": 2,
+      "tema": "extensoes",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Extensões e automação\" na fase 2. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-extensoes-03",
+      "fase": 2,
+      "tema": "extensoes",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Extensões e automação\" na fase 2. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-extensoes-04",
+      "fase": 2,
+      "tema": "extensoes",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 4 de \"Extensões e automação\" na fase 2. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "f2-seguranca-01",
+      "fase": 2,
+      "tema": "seguranca",
+      "afirmacao": "No terminal, Shift+Tab alterna entre os modos de permissão durante a sessão.",
+      "resposta": true,
+      "explicacao": "O atalho percorre os modos disponíveis, e a barra de status mostra qual está ativo.",
+      "fonte": "https://code.claude.com/docs/pt/permission-modes",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-seguranca-01",
+      "fase": 2,
+      "tema": "seguranca",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Segurança e permissões\" na fase 2. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-seguranca-02",
+      "fase": 2,
+      "tema": "seguranca",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Segurança e permissões\" na fase 2. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f2-seguranca-03",
+      "fase": 2,
+      "tema": "seguranca",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Segurança e permissões\" na fase 2. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-conceitos-01",
+      "fase": 3,
+      "tema": "conceitos",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Conceitos e valor\" na fase 3. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-conceitos-02",
+      "fase": 3,
+      "tema": "conceitos",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Conceitos e valor\" na fase 3. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-conceitos-03",
+      "fase": 3,
+      "tema": "conceitos",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Conceitos e valor\" na fase 3. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-conceitos-04",
+      "fase": 3,
+      "tema": "conceitos",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 4 de \"Conceitos e valor\" na fase 3. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "f3-uso-01",
+      "fase": 3,
+      "tema": "uso",
+      "afirmacao": "O /rewind desfaz a alteração de um arquivo que só foi modificado por comandos Bash.",
+      "resposta": false,
+      "explicacao": "Arquivos alterados somente por comandos Bash não são rastreados pelos checkpoints. Para revertê-los, use controle de versão, como o Git.",
+      "fonte": "https://code.claude.com/docs/pt/checkpointing",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-uso-01",
+      "fase": 3,
+      "tema": "uso",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Uso no dia a dia\" na fase 3. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-uso-02",
+      "fase": 3,
+      "tema": "uso",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Uso no dia a dia\" na fase 3. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-uso-03",
+      "fase": 3,
+      "tema": "uso",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Uso no dia a dia\" na fase 3. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-contexto-01",
+      "fase": 3,
+      "tema": "contexto",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Contexto e memória\" na fase 3. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-contexto-02",
+      "fase": 3,
+      "tema": "contexto",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Contexto e memória\" na fase 3. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-contexto-03",
+      "fase": 3,
+      "tema": "contexto",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Contexto e memória\" na fase 3. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-contexto-04",
+      "fase": 3,
+      "tema": "contexto",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 4 de \"Contexto e memória\" na fase 3. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "f3-extensoes-01",
+      "fase": 3,
+      "tema": "extensoes",
+      "afirmacao": "Um hook PreToolUse que termina com o código de saída 2 bloqueia a chamada da ferramenta.",
+      "resposta": true,
+      "explicacao": "O evento ocorre antes da execução da ferramenta, e o código de saída 2 impede que ela aconteça.",
+      "fonte": "https://code.claude.com/docs/pt/hooks-guide",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-extensoes-01",
+      "fase": 3,
+      "tema": "extensoes",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Extensões e automação\" na fase 3. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-extensoes-02",
+      "fase": 3,
+      "tema": "extensoes",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Extensões e automação\" na fase 3. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-extensoes-03",
+      "fase": 3,
+      "tema": "extensoes",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Extensões e automação\" na fase 3. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-seguranca-01",
+      "fase": 3,
+      "tema": "seguranca",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 1 de \"Segurança e permissões\" na fase 3. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-seguranca-02",
+      "fase": 3,
+      "tema": "seguranca",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 2 de \"Segurança e permissões\" na fase 3. Resposta esperada: Verdadeiro.",
+      "resposta": true,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-seguranca-03",
+      "fase": 3,
+      "tema": "seguranca",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 3 de \"Segurança e permissões\" na fase 3. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    },
+    {
+      "id": "ficticia-f3-seguranca-04",
+      "fase": 3,
+      "tema": "seguranca",
+      "afirmacao": "[FICTÍCIA] Afirmação provisória 4 de \"Segurança e permissões\" na fase 3. Resposta esperada: Falso.",
+      "resposta": false,
+      "explicacao": "Pergunta fictícia, usada só para testar a interface. Ela será substituída por uma pergunta real na etapa de conteúdo.",
+      "fonte": "https://code.claude.com/docs/pt/overview",
+      "status": "rascunho"
+    }
+  ]
+}
