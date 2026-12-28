@@ -1,6 +1,6 @@
 # Revisão das perguntas
 
-Banco versão 2, atualizado em 2026-12-28. 60 perguntas: 0 aprovadas e 60 em rascunho.
+Banco versão 2, atualizado em 2026-12-28. 60 perguntas: 60 aprovadas e 0 em rascunho.
 
 Arquivo gerado por `npm run revisao` a partir de `public/data/perguntas.json`. Não edite à mão: peça os ajustes e gere de novo.
 
@@ -17,7 +17,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Conceitos e valor
 
-#### f1-conceitos-01 (rascunho)
+#### f1-conceitos-01 (aprovada)
 
 > O Claude Code pode ser usado no terminal, em editores de código, em um aplicativo para computador e no navegador.
 
@@ -26,7 +26,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/overview>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/overview)): "Available in your terminal, IDE, desktop app, and browser."
 
-#### f1-conceitos-02 (rascunho)
+#### f1-conceitos-02 (aprovada)
 
 > O Claude Code só sugere trechos de código; cabe à pessoa copiar o texto e alterar os arquivos.
 
@@ -35,7 +35,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/overview>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/overview)): "Claude Code is an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools."
 
-#### f1-conceitos-03 (rascunho)
+#### f1-conceitos-03 (aprovada)
 
 > Além de programar, o Claude Code pode ajudar em tarefas como escrever documentação e pesquisar assuntos.
 
@@ -44,7 +44,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/how-claude-code-works>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/how-claude-code-works)): "While it excels at coding, it can help with anything you can do from the command line: writing docs, running builds, searching files, researching topics, and more."
 
-#### f1-conceitos-04 (rascunho)
+#### f1-conceitos-04 (aprovada)
 
 > Ao pedir uma tarefa, a pessoa precisa dizer ao Claude Code quais arquivos ele deve abrir e quais comandos deve executar.
 
@@ -55,7 +55,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Uso no dia a dia
 
-#### f1-uso-01 (rascunho)
+#### f1-uso-01 (aprovada)
 
 > Descrever o problema com detalhes e dizer como deve ficar o resultado esperado costuma poupar rodadas de correção com o Claude Code.
 
@@ -64,7 +64,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/best-practices>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/best-practices)): "If you name the file, describe the symptom, and say what "fixed" looks like up front, you usually save yourself a round of corrections later."
 
-#### f1-uso-02 (rascunho)
+#### f1-uso-02 (aprovada)
 
 > Ao fechar o Claude Code, a conversa se perde e não há como continuar de onde você parou.
 
@@ -73,7 +73,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/sessions>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/sessions)): "Sessions are saved continuously to local transcript files as you work, so you can return to one after exiting or running /clear."
 
-#### f1-uso-03 (rascunho)
+#### f1-uso-03 (aprovada)
 
 > Se o resultado não agradar, o comando /rewind, digitado na conversa, permite voltar os arquivos editados pelo Claude a um ponto anterior.
 
@@ -82,7 +82,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/checkpointing>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/checkpointing)): "Claude Code automatically tracks Claude's file edits as you work. To undo edits, run /rewind or its alias /undo in your session to open the rewind menu."
 
-#### f1-uso-04 (rascunho)
+#### f1-uso-04 (aprovada)
 
 > Quando o Claude avisa que terminou uma tarefa, esse aviso já é prova suficiente de que tudo funciona como deveria.
 
@@ -93,7 +93,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Contexto e memória
 
-#### f1-contexto-01 (rascunho)
+#### f1-contexto-01 (aprovada)
 
 > Cada nova conversa com o Claude Code começa sem o histórico das conversas anteriores.
 
@@ -102,7 +102,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/how-claude-code-works>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/how-claude-code-works)): "Each new session starts with a fresh context window, without the conversation history from previous sessions."
 
-#### f1-contexto-02 (rascunho)
+#### f1-contexto-02 (aprovada)
 
 > Para o Claude seguir o arquivo de instruções do projeto (CLAUDE.md), é preciso colar essas instruções de novo no começo de cada conversa.
 
@@ -111,7 +111,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/memory>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/memory)): "You write these files in plain text; Claude reads them at the start of every session."
 
-#### f1-contexto-03 (rascunho)
+#### f1-contexto-03 (aprovada)
 
 > Em conversas muito longas, instruções dadas lá no começo podem se perder quando o Claude resume a conversa para liberar espaço.
 
@@ -120,7 +120,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/how-claude-code-works>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/how-claude-code-works)): "It compacts the conversation into a summary. The summary keeps your requests and key code snippets, but detailed instructions from early in the conversation may be lost."
 
-#### f1-contexto-04 (rascunho)
+#### f1-contexto-04 (aprovada)
 
 > Manter assuntos sem relação na mesma conversa longa costuma melhorar as respostas, porque o Claude acumula mais informação.
 
@@ -131,7 +131,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Extensões e automação
 
-#### f1-extensoes-01 (rascunho)
+#### f1-extensoes-01 (aprovada)
 
 > O Claude Code pode se conectar a outras ferramentas, como bancos de dados, por meio do MCP, um padrão aberto para integrar a IA a outros sistemas.
 
@@ -140,7 +140,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/mcp>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/mcp)): "Claude Code can connect to hundreds of external tools and data sources through the Model Context Protocol (MCP), an open source standard for AI-tool integrations. MCP servers give Claude Code access to your tools, databases, and APIs."
 
-#### f1-extensoes-02 (rascunho)
+#### f1-extensoes-02 (aprovada)
 
 > O Claude Code pode executar ações automaticamente em momentos definidos, como avisar a pessoa quando estiver esperando uma resposta dela.
 
@@ -149,7 +149,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/hooks-guide>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/hooks-guide)): "This walkthrough creates a desktop notification hook, so you get alerted whenever Claude is waiting for your input instead of watching the terminal."
 
-#### f1-extensoes-03 (rascunho)
+#### f1-extensoes-03 (aprovada)
 
 > Ensinar ao Claude Code um procedimento reutilizável, como um checklist, exige programar um aplicativo à parte.
 
@@ -158,7 +158,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/skills>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/skills)): "Skills extend what Claude can do. Create a SKILL.md file with instructions, and Claude adds it to its toolkit. Claude uses skills when relevant, or you can invoke one directly with /skill-name."
 
-#### f1-extensoes-04 (rascunho)
+#### f1-extensoes-04 (aprovada)
 
 > Para usar a mesma configuração do Claude Code em vários projetos, é preciso refazê-la manualmente em cada um deles.
 
@@ -169,7 +169,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Segurança e permissões
 
-#### f1-seguranca-01 (rascunho)
+#### f1-seguranca-01 (aprovada)
 
 > No modo em que pede aprovação (Manual mode), o Claude Code pergunta antes de editar arquivos ou executar comandos.
 
@@ -178,7 +178,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/security>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/security)): "Manual mode: Claude Code starts with read-only permissions. When it needs to edit files, run tests, or execute commands, it asks you first"
 
-#### f1-seguranca-02 (rascunho)
+#### f1-seguranca-02 (aprovada)
 
 > Antes de aprovar, cabe à pessoa que usa o Claude Code revisar se o código e os comandos propostos são seguros.
 
@@ -187,7 +187,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/security>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/security)): "You're responsible for reviewing proposed code and commands for safety before approval."
 
-#### f1-seguranca-03 (rascunho)
+#### f1-seguranca-03 (aprovada)
 
 > Com as proteções do Claude Code, o prompt injection (texto malicioso que tenta manipular a IA) deixa de ser um risco.
 
@@ -196,7 +196,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/security>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/security)): "While these protections significantly reduce risk, no system is completely immune to all attacks."
 
-#### f1-seguranca-04 (rascunho)
+#### f1-seguranca-04 (aprovada)
 
 > Em planos comerciais, como Team e Enterprise, a Anthropic usa por padrão o código enviado ao Claude Code para treinar seus modelos.
 
@@ -209,7 +209,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Conceitos e valor
 
-#### f2-conceitos-01 (rascunho)
+#### f2-conceitos-01 (aprovada)
 
 > Ao receber uma tarefa, o Claude Code trabalha em três fases que se misturam: reunir contexto, agir e verificar os resultados.
 
@@ -218,7 +218,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/how-claude-code-works>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/how-claude-code-works)): "When you give Claude a task, it works through three phases: gather context, take action, and verify results."
 
-#### f2-conceitos-02 (rascunho)
+#### f2-conceitos-02 (aprovada)
 
 > Depois que o Claude Code começa uma tarefa, a pessoa precisa esperar até o fim para mudar a direção do trabalho.
 
@@ -227,7 +227,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/how-claude-code-works>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/how-claude-code-works)): "You can interrupt at any point to steer Claude in a different direction, provide additional context, or ask it to try a different approach."
 
-#### f2-conceitos-03 (rascunho)
+#### f2-conceitos-03 (aprovada)
 
 > Em tarefas leves e bem delimitadas, trocar o Opus pelo Sonnet ajuda a reduzir custos.
 
@@ -236,7 +236,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/costs>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/costs)): "Start with Opus for most coding and other complex, multi-step work, and switch to Sonnet, which costs less than Opus, for lighter, well-scoped tasks."
 
-#### f2-conceitos-04 (rascunho)
+#### f2-conceitos-04 (aprovada)
 
 > Uma pergunta curta custa pouco mesmo em uma sessão longa, porque o histórico da conversa não é reenviado ao modelo a cada pedido.
 
@@ -247,7 +247,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Uso no dia a dia
 
-#### f2-uso-01 (rascunho)
+#### f2-uso-01 (aprovada)
 
 > O comando claude --continue, digitado no terminal, reabre a sessão mais recente da pasta atual.
 
@@ -256,7 +256,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/sessions>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/sessions)): "claude --continue \| Reopens the most recent session in the current directory"
 
-#### f2-uso-02 (rascunho)
+#### f2-uso-02 (aprovada)
 
 > Uma pergunta rápida feita com /btw é adicionada ao histórico da conversa principal, como qualquer outra mensagem.
 
@@ -265,7 +265,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/interactive-mode>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/interactive-mode)): "Use /btw to ask a question about your current work without adding to the conversation history."
 
-#### f2-uso-03 (rascunho)
+#### f2-uso-03 (aprovada)
 
 > Pressionar Esc duas vezes com o campo de mensagem vazio abre o menu de rewind, o mesmo do comando /rewind.
 
@@ -274,7 +274,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/checkpointing>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/checkpointing)): "Run /rewind, or press Esc twice when the prompt input is empty, to open the rewind menu."
 
-#### f2-uso-04 (rascunho)
+#### f2-uso-04 (aprovada)
 
 > Ao usar /branch para testar outra abordagem, a conversa original é substituída pela nova versão.
 
@@ -285,7 +285,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Contexto e memória
 
-#### f2-contexto-01 (rascunho)
+#### f2-contexto-01 (aprovada)
 
 > As instruções do CLAUDE.md funcionam como uma configuração obrigatória, capaz de bloquear ações do Claude.
 
@@ -294,7 +294,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/memory>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/memory)): "Claude treats CLAUDE.md files and auto memory as context. They aren't enforced configuration. To block an action regardless of what Claude decides, use a \[PreToolUse hook\]"
 
-#### f2-contexto-02 (rascunho)
+#### f2-contexto-02 (aprovada)
 
 > Se o projeto já tem um CLAUDE.md, o comando /init sugere melhorias em vez de sobrescrever o arquivo.
 
@@ -303,7 +303,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/memory>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/memory)): "If a CLAUDE.md already exists, /init suggests improvements rather than overwriting it."
 
-#### f2-contexto-03 (rascunho)
+#### f2-contexto-03 (aprovada)
 
 > As instruções em ~/.claude/CLAUDE.md são compartilhadas com a equipe do projeto por meio do controle de versão.
 
@@ -312,7 +312,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/memory>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/memory)): "User instructions \| ~/.claude/CLAUDE.md, or CLAUDE.md in the directory you set as CLAUDE\_CONFIG\_DIR \| Personal preferences for all projects \| Code styling preferences, personal tooling shortcuts \| Only you (all projects)"
 
-#### f2-contexto-04 (rascunho)
+#### f2-contexto-04 (aprovada)
 
 > Ao rodar /compact com uma instrução de foco, você indica o que o resumo da conversa deve preservar.
 
@@ -323,7 +323,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Extensões e automação
 
-#### f2-extensoes-01 (rascunho)
+#### f2-extensoes-01 (aprovada)
 
 > O comando /hooks, digitado no Claude Code, abre uma lista com os hooks configurados.
 
@@ -332,7 +332,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/hooks-guide>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/hooks-guide)): "Type /hooks at the Claude Code prompt to open the hooks browser. Your new hook appears in the list under Notification."
 
-#### f2-extensoes-02 (rascunho)
+#### f2-extensoes-02 (aprovada)
 
 > Um subagent faz seu trabalho dentro da janela de contexto da conversa principal.
 
@@ -341,7 +341,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/sub-agents>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/sub-agents)): "Each subagent runs in its own context window with a custom system prompt, specific tool access, and your permission rules."
 
-#### f2-extensoes-03 (rascunho)
+#### f2-extensoes-03 (aprovada)
 
 > A opção -p, ou --print, faz o Claude Code rodar em modo não interativo, útil em scripts.
 
@@ -350,7 +350,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/headless>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/headless)): "Add the -p (or --print) flag to any claude command to run it non-interactively."
 
-#### f2-extensoes-04 (rascunho)
+#### f2-extensoes-04 (aprovada)
 
 > Para instalar um plugin, é preciso receber a pasta dele de alguém, pois não existem catálogos de plugins.
 
@@ -361,7 +361,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Segurança e permissões
 
-#### f2-seguranca-01 (rascunho)
+#### f2-seguranca-01 (aprovada)
 
 > No terminal, Shift+Tab alterna entre os modos de permissão durante a sessão.
 
@@ -370,7 +370,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/permission-modes>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/permission-modes)): "During a session: press Shift+Tab to cycle permission modes."
 
-#### f2-seguranca-02 (rascunho)
+#### f2-seguranca-02 (aprovada)
 
 > O comando /permissions mostra as regras de permissão e de qual arquivo settings.json cada uma vem.
 
@@ -379,7 +379,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/permissions>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/permissions)): "You can view and manage Claude Code's tool permissions with /permissions. The dialog lists all permission rules and the settings.json file each rule comes from."
 
-#### f2-seguranca-03 (rascunho)
+#### f2-seguranca-03 (aprovada)
 
 > No modo acceptEdits, além das edições de arquivos, qualquer comando de terminal é aprovado sem perguntar.
 
@@ -388,7 +388,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/permission-modes>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/permission-modes)): "In addition to file edits, acceptEdits mode auto-approves common filesystem Bash commands: mkdir, touch, rm, rmdir, mv, cp, and sed."
 
-#### f2-seguranca-04 (rascunho)
+#### f2-seguranca-04 (aprovada)
 
 > Ao aprovar um comando Bash com "Yes, and don't ask again", a aprovação expira quando a sessão termina.
 
@@ -401,7 +401,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Conceitos e valor
 
-#### f3-conceitos-01 (rascunho)
+#### f3-conceitos-01 (aprovada)
 
 > Para um guia de estilo de API extenso, usado só em algumas tarefas, uma skill é mais indicada que o CLAUDE.md, que carrega em toda sessão.
 
@@ -410,7 +410,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/features-overview>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/features-overview)): "CLAUDE.md + Skills \| CLAUDE.md holds always-on rules; skills hold reference material loaded on demand \| CLAUDE.md says "follow our API conventions," a skill contains the full API style guide"
 
-#### f3-conceitos-02 (rascunho)
+#### f3-conceitos-02 (aprovada)
 
 > Para ensinar ao Claude o passo a passo de revisão de código da equipe, o recurso mais indicado é um servidor MCP.
 
@@ -419,7 +419,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/features-overview>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/features-overview)): "Examples \| Slack integration, database queries, browser control \| Code review checklist, deploy workflow, API style guide"
 
-#### f3-conceitos-03 (rascunho)
+#### f3-conceitos-03 (aprovada)
 
 > No ambiente de execução em nuvem, o Claude Code pode trabalhar em repositórios que não estão na máquina da pessoa.
 
@@ -428,7 +428,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/how-claude-code-works>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/how-claude-code-works)): "Cloud \| Anthropic-managed VMs, or self-hosted environments your organization operates \| Offload tasks, work on repos you don't have locally"
 
-#### f3-conceitos-04 (rascunho)
+#### f3-conceitos-04 (aprovada)
 
 > O alias de modelo opusplan usa o Sonnet durante o plan mode e troca para o Opus na hora de executar as mudanças.
 
@@ -439,7 +439,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Uso no dia a dia
 
-#### f3-uso-01 (rascunho)
+#### f3-uso-01 (aprovada)
 
 > O /rewind desfaz a alteração de um arquivo que só foi modificado por comandos Bash.
 
@@ -448,7 +448,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/checkpointing>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/checkpointing)): "A file that only Bash commands changed isn't tracked and stays as it is. To revert it, use version control, such as Git."
 
-#### f3-uso-02 (rascunho)
+#### f3-uso-02 (aprovada)
 
 > Sessões criadas com claude -p não aparecem no seletor de sessões, mas podem ser retomadas passando o ID para claude --resume.
 
@@ -457,7 +457,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/sessions>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/sessions)): "Claude Code leaves sessions created with claude -p or the Agent SDK out of the session picker and out of claude --continue. You can still resume one by passing its session ID"
 
-#### f3-uso-03 (rascunho)
+#### f3-uso-03 (aprovada)
 
 > No modo não interativo (claude -p), a flag --max-turns limita quantos turnos agênticos a execução pode fazer.
 
@@ -466,7 +466,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/cli-reference>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/cli-reference)): "--max-turns \| Limit the number of agentic turns (print mode only). No limit by default."
 
-#### f3-uso-04 (rascunho)
+#### f3-uso-04 (aprovada)
 
 > Ao retomar uma sessão encerrada com claude --resume, o Claude Code restaura automaticamente flags de abertura como --add-dir e --settings.
 
@@ -477,7 +477,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Contexto e memória
 
-#### f3-contexto-01 (rascunho)
+#### f3-contexto-01 (aprovada)
 
 > Dividir um CLAUDE.md longo em arquivos importados com @ reduz o contexto consumido, porque eles carregam sob demanda.
 
@@ -486,7 +486,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/memory>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/memory)): "help you organize a long file but don't reduce its context cost, because imported files load together with the CLAUDE.md that imports them."
 
-#### f3-contexto-02 (rascunho)
+#### f3-contexto-02 (aprovada)
 
 > Todas as worktrees de um mesmo repositório git compartilham um único diretório de auto memory.
 
@@ -495,7 +495,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/memory>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/memory)): "The \<project\> path is derived from the git repository, so all worktrees and subdirectories within the same repo share one auto memory directory."
 
-#### f3-contexto-03 (rascunho)
+#### f3-contexto-03 (aprovada)
 
 > Regras de .claude/rules com paths no frontmatter sobrevivem à compactação da mesma forma que o CLAUDE.md da raiz do projeto.
 
@@ -504,7 +504,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/context-window>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/context-window)): "Path-scoped rules and nested CLAUDE.md files load into the conversation history on demand, so compaction can summarize them away with everything else."
 
-#### f3-contexto-04 (rascunho)
+#### f3-contexto-04 (aprovada)
 
 > Um CLAUDE.md dentro de uma subpasta do projeto não carrega ao abrir a sessão, e sim quando o Claude lê ou edita um arquivo daquela subpasta.
 
@@ -515,7 +515,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Extensões e automação
 
-#### f3-extensoes-01 (rascunho)
+#### f3-extensoes-01 (aprovada)
 
 > Um hook PreToolUse que termina com o código de saída 2 bloqueia a chamada da ferramenta.
 
@@ -524,7 +524,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/hooks-guide>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/hooks-guide)): "The example below registers two PreToolUse hooks on Bash. The first appends every command to a log file and exits 0. The second runs a script that exits 2 to deny when the command contains rm -rf:"
 
-#### f3-extensoes-02 (rascunho)
+#### f3-extensoes-02 (aprovada)
 
 > Por padrão, claude --worktree feature-auth cria o worktree em .claude/worktrees/feature-auth/, em um novo branch chamado worktree-feature-auth.
 
@@ -533,7 +533,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/worktrees>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/worktrees)): "By default, the worktree is created under .claude/worktrees/\<name\>/ at your repository root, on a new branch named worktree-\<name\>:"
 
-#### f3-extensoes-03 (rascunho)
+#### f3-extensoes-03 (aprovada)
 
 > Um servidor MCP adicionado no escopo padrão, o local, fica disponível em todos os projetos do usuário.
 
@@ -542,7 +542,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/mcp>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/mcp)): "Local scope is the default. A local-scoped server loads only in the project where you added it and stays private to you."
 
-#### f3-extensoes-04 (rascunho)
+#### f3-extensoes-04 (aprovada)
 
 > Com disable-model-invocation: true no frontmatter, a skill deixa de poder ser chamada pela pessoa com /nome.
 
@@ -553,7 +553,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 
 ### Segurança e permissões
 
-#### f3-seguranca-01 (rascunho)
+#### f3-seguranca-01 (aprovada)
 
 > Uma regra deny ampla, que bloqueia todos os comandos aws, bloqueia também comandos que combinam com uma regra allow mais específica, como Bash(aws s3 ls).
 
@@ -562,7 +562,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/permissions>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/permissions)): "A broad deny rule like Bash(aws \*) blocks every matching call, including calls that also match a narrower allow rule like Bash(aws s3 ls). An allow rule can't carve an exception out of a deny rule."
 
-#### f3-seguranca-02 (rascunho)
+#### f3-seguranca-02 (aprovada)
 
 > Se a mesma chave, como model, estiver nos dois arquivos, o valor de .claude/settings.json prevalece sobre o de .claude/settings.local.json.
 
@@ -571,7 +571,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/settings>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/settings)): "Settings precedence, highest first: managed settings, command line, project local, shared project, user."
 
-#### f3-seguranca-03 (rascunho)
+#### f3-seguranca-03 (aprovada)
 
 > O sandboxing do Bash não limita as ferramentas Read, Edit e Write, que o próprio Claude Code executa sem passar pelo terminal.
 
@@ -580,7 +580,7 @@ Para pedir ajustes, cite o ID (por exemplo, f2-uso-03). Uma pergunta só passa a
 - **Fonte:** <https://code.claude.com/docs/pt/sandboxing>
 - **Trecho da documentação** ([em inglês](https://code.claude.com/docs/en/sandboxing)): "Claude Code runs these tools itself, so the sandbox doesn't limit them. Your permission rules and permission mode decide which files they can read or change."
 
-#### f3-seguranca-04 (rascunho)
+#### f3-seguranca-04 (aprovada)
 
 > No modo bypassPermissions, as regras deny deixam de ser aplicadas.
 

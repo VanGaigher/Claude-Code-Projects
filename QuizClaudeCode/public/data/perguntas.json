@@ -32,7 +32,7 @@
       "resposta": true,
       "explicacao": "Ele está disponível em diferentes ambientes, e a pessoa escolhe o que combina melhor com sua forma de trabalhar.",
       "fonte": "https://code.claude.com/docs/pt/overview",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-conceitos-02",
@@ -42,7 +42,7 @@
       "resposta": false,
       "explicacao": "Além de sugerir, ele lê o projeto, edita arquivos e executa comandos.",
       "fonte": "https://code.claude.com/docs/pt/overview",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-conceitos-03",
@@ -52,7 +52,7 @@
       "resposta": true,
       "explicacao": "Embora se destaque em programação, ele também ajuda em outras tarefas, como escrever documentos, procurar arquivos e pesquisar temas.",
       "fonte": "https://code.claude.com/docs/pt/how-claude-code-works",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-conceitos-04",
@@ -62,7 +62,7 @@
       "resposta": false,
       "explicacao": "Basta explicar o objetivo e dar contexto, como faria ao delegar a um colega. O próprio Claude Code descobre quais arquivos ler e o que executar.",
       "fonte": "https://code.claude.com/docs/pt/how-claude-code-works",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-uso-01",
@@ -72,7 +72,7 @@
       "resposta": true,
       "explicacao": "A documentação recomenda pedidos específicos: dizer onde está o problema, descrever o que acontece e explicar logo de início como seria o resultado certo costuma evitar uma rodada de correções depois.",
       "fonte": "https://code.claude.com/docs/pt/best-practices",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-uso-02",
@@ -82,7 +82,7 @@
       "resposta": false,
       "explicacao": "As conversas (chamadas de sessões) são salvas continuamente no seu computador enquanto você trabalha. Depois de sair, é possível retomá-las, por exemplo com o comando /resume.",
       "fonte": "https://code.claude.com/docs/pt/sessions",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-uso-03",
@@ -92,7 +92,7 @@
       "resposta": true,
       "explicacao": "O Claude Code registra automaticamente as edições que o Claude faz nos arquivos. O comando /rewind (ou /undo) abre um menu para escolher um ponto anterior da conversa e desfazer essas edições.",
       "fonte": "https://code.claude.com/docs/pt/checkpointing",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-uso-04",
@@ -102,7 +102,7 @@
       "resposta": false,
       "explicacao": "A documentação recomenda pedir evidências, como a verificação que o Claude executou e o resultado dela, ou uma captura de tela. Uma frase como \"todos os testes passaram\", sozinha, diz muito pouco.",
       "fonte": "https://code.claude.com/docs/pt/best-practices",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-contexto-01",
@@ -112,7 +112,7 @@
       "resposta": true,
       "explicacao": "Toda sessão nova começa do zero, sem a conversa das sessões passadas. O que precisa ser lembrado fica em arquivos: as instruções que você escreve no CLAUDE.md e as anotações que o próprio Claude guarda (auto memory).",
       "fonte": "https://code.claude.com/docs/pt/how-claude-code-works",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-contexto-02",
@@ -122,7 +122,7 @@
       "resposta": false,
       "explicacao": "Você escreve o CLAUDE.md uma vez, em texto simples, e o Claude o lê automaticamente no início de toda sessão. É justamente para não repetir as mesmas explicações a cada conversa.",
       "fonte": "https://code.claude.com/docs/pt/memory",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-contexto-03",
@@ -132,7 +132,7 @@
       "resposta": true,
       "explicacao": "Quando o espaço da conversa se esgota, o Claude Code a resume automaticamente. O resumo mantém seus pedidos e trechos importantes, mas instruções detalhadas do início podem se perder. Regras permanentes devem ficar no CLAUDE.md.",
       "fonte": "https://code.claude.com/docs/pt/how-claude-code-works",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-contexto-04",
@@ -142,7 +142,7 @@
       "resposta": false,
       "explicacao": "A documentação recomenda começar uma conversa limpa (comando /clear) ao trocar de tarefa: uma conversa focada no assunto atual gera respostas melhores e custa menos.",
       "fonte": "https://code.claude.com/docs/pt/best-practices",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-extensoes-01",
@@ -152,7 +152,7 @@
       "resposta": true,
       "explicacao": "Com o MCP (Model Context Protocol), o Claude Code acessa ferramentas externas, bancos de dados e APIs, como rastreadores de tarefas e painéis de monitoramento.",
       "fonte": "https://code.claude.com/docs/pt/mcp",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-extensoes-02",
@@ -162,7 +162,7 @@
       "resposta": true,
       "explicacao": "Os hooks rodam comandos automaticamente em pontos do funcionamento do Claude Code. Um exemplo da documentação envia uma notificação na área de trabalho quando o Claude aguarda a pessoa.",
       "fonte": "https://code.claude.com/docs/pt/hooks-guide",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-extensoes-03",
@@ -172,7 +172,7 @@
       "resposta": false,
       "explicacao": "Basta criar uma skill: um arquivo de texto chamado SKILL.md com as instruções. O Claude passa a usá-la quando for útil, ou a pessoa a chama digitando / e o nome da skill.",
       "fonte": "https://code.claude.com/docs/pt/skills",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-extensoes-04",
@@ -182,7 +182,7 @@
       "resposta": false,
       "explicacao": "Um plugin, pacote que reúne extensões como skills e hooks, permite compartilhar a configuração e instalá-la em muitos projetos de uma vez.",
       "fonte": "https://code.claude.com/docs/pt/plugins/overview",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-seguranca-01",
@@ -192,7 +192,7 @@
       "resposta": true,
       "explicacao": "No Manual mode, quando precisa editar arquivos, rodar testes ou executar comandos, o Claude Code pergunta primeiro, e você escolhe se aprova a ação uma vez ou se a libera dali em diante.",
       "fonte": "https://code.claude.com/docs/pt/security",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-seguranca-02",
@@ -202,7 +202,7 @@
       "resposta": true,
       "explicacao": "A documentação de segurança diz que você é responsável por revisar a segurança do código e dos comandos propostos antes de aprová-los. A ferramenta ajuda, mas a decisão final é de quem aprova.",
       "fonte": "https://code.claude.com/docs/pt/security",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-seguranca-03",
@@ -212,7 +212,7 @@
       "resposta": false,
       "explicacao": "As proteções reduzem bastante o risco, mas a documentação avisa que nenhum sistema é imune a todos os ataques. Por isso, recomenda revisar os comandos sugeridos e evitar passar ao Claude conteúdo de origem não confiável.",
       "fonte": "https://code.claude.com/docs/pt/security",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f1-seguranca-04",
@@ -222,7 +222,7 @@
       "resposta": false,
       "explicacao": "Nos termos comerciais, a Anthropic não treina modelos com o código ou os pedidos enviados ao Claude Code, a menos que o cliente escolha fornecer seus dados para melhorar os modelos.",
       "fonte": "https://code.claude.com/docs/pt/data-usage",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-conceitos-01",
@@ -232,7 +232,7 @@
       "resposta": true,
       "explicacao": "Esse é o agentic loop descrito na documentação. As fases se repetem conforme a tarefa exige, e o Claude usa ferramentas em todas elas até concluir o trabalho.",
       "fonte": "https://code.claude.com/docs/pt/how-claude-code-works",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-conceitos-02",
@@ -242,7 +242,7 @@
       "resposta": false,
       "explicacao": "A pessoa também faz parte do ciclo de trabalho: pode interromper a qualquer momento para redirecionar o Claude, dar mais contexto ou pedir outra abordagem, sem recomeçar do zero.",
       "fonte": "https://code.claude.com/docs/pt/how-claude-code-works",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-conceitos-03",
@@ -252,7 +252,7 @@
       "resposta": true,
       "explicacao": "A documentação recomenda começar pelo Opus em trabalhos complexos de várias etapas e trocar para o Sonnet, que custa menos, em tarefas mais leves e bem delimitadas.",
       "fonte": "https://code.claude.com/docs/pt/costs",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-conceitos-04",
@@ -262,7 +262,7 @@
       "resposta": false,
       "explicacao": "O Claude Code envia a conversa inteira a cada pedido. Por isso, até uma pergunta de uma linha em uma sessão aberta o dia todo consome uso referente a toda a conversa.",
       "fonte": "https://code.claude.com/docs/pt/costs",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-uso-01",
@@ -272,7 +272,7 @@
       "resposta": true,
       "explicacao": "claude --continue (ou claude -c) reabre a sessão mais recente do diretório atual. Para escolher outra sessão, use claude --resume, que abre o seletor de sessões.",
       "fonte": "https://code.claude.com/docs/pt/sessions",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-uso-02",
@@ -282,7 +282,7 @@
       "resposta": false,
       "explicacao": "O /btw serve para fazer uma pergunta paralela sobre o trabalho atual sem adicioná-la ao histórico da conversa. Ele responde com base no que já está na sessão e não usa ferramentas.",
       "fonte": "https://code.claude.com/docs/pt/interactive-mode",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-uso-03",
@@ -292,7 +292,7 @@
       "resposta": true,
       "explicacao": "Com o campo de mensagem vazio, Esc duas vezes abre o menu de rewind. Fora do modo vim, se houver texto digitado, o duplo Esc limpa o campo em vez de abrir o menu.",
       "fonte": "https://code.claude.com/docs/pt/checkpointing",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-uso-04",
@@ -302,7 +302,7 @@
       "resposta": false,
       "explicacao": "O /branch cria uma cópia da conversa até aquele ponto e muda você para ela, mantendo a original intacta. Para voltar à conversa original, use /resume.",
       "fonte": "https://code.claude.com/docs/pt/sessions",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-contexto-01",
@@ -312,7 +312,7 @@
       "resposta": false,
       "explicacao": "O CLAUDE.md é tratado como contexto e orienta o comportamento. Para bloquear uma ação, use um hook PreToolUse.",
       "fonte": "https://code.claude.com/docs/pt/memory",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-contexto-02",
@@ -322,7 +322,7 @@
       "resposta": true,
       "explicacao": "O /init analisa o código e gera um CLAUDE.md inicial com comandos de build, testes e convenções. Quando o arquivo já existe, ele propõe melhorias em vez de substituí-lo.",
       "fonte": "https://code.claude.com/docs/pt/memory",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-contexto-03",
@@ -332,7 +332,7 @@
       "resposta": false,
       "explicacao": "O ~/.claude/CLAUDE.md guarda preferências pessoais, vale para todos os seus projetos e fica só com você. Para instruções da equipe, use o CLAUDE.md do projeto (./CLAUDE.md ou ./.claude/CLAUDE.md), compartilhado pelo controle de versão.",
       "fonte": "https://code.claude.com/docs/pt/memory",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-contexto-04",
@@ -342,7 +342,7 @@
       "resposta": true,
       "explicacao": "O /compact substitui a conversa por um resumo. Com instruções, como /compact focus on the auth bug fix, o resumo mantém o que você escolheu, em vez do que a compactação automática considera importante.",
       "fonte": "https://code.claude.com/docs/pt/context-window",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-extensoes-01",
@@ -352,7 +352,7 @@
       "resposta": true,
       "explicacao": "O /hooks abre o navegador de hooks, onde aparecem os hooks configurados, agrupados pelo evento que os dispara. A documentação o usa para conferir se um hook novo foi registrado.",
       "fonte": "https://code.claude.com/docs/pt/hooks-guide",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-extensoes-02",
@@ -362,7 +362,7 @@
       "resposta": false,
       "explicacao": "Cada subagent roda na própria janela de contexto, com prompt de sistema e acesso a ferramentas próprios, e devolve à conversa principal apenas um resumo.",
       "fonte": "https://code.claude.com/docs/pt/sub-agents",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-extensoes-03",
@@ -372,7 +372,7 @@
       "resposta": true,
       "explicacao": "Adicionar -p (ou --print) a um comando claude o executa sem interação, como em claude -p \"O que faz o módulo de autenticação?\".",
       "fonte": "https://code.claude.com/docs/pt/headless",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-extensoes-04",
@@ -382,7 +382,7 @@
       "resposta": false,
       "explicacao": "A maioria dos plugins vem de um marketplace, um catálogo que lista plugins e de onde buscá-los. O comando /plugin mostra, na aba Discover, os plugins dos marketplaces adicionados.",
       "fonte": "https://code.claude.com/docs/pt/plugins/overview",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-seguranca-01",
@@ -392,7 +392,7 @@
       "resposta": true,
       "explicacao": "O atalho percorre os modos disponíveis, e a barra de status mostra qual está ativo.",
       "fonte": "https://code.claude.com/docs/pt/permission-modes",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-seguranca-02",
@@ -402,7 +402,7 @@
       "resposta": true,
       "explicacao": "O diálogo aberto por /permissions lista todas as regras de permissão e o arquivo settings.json de origem de cada uma. Nele também é possível adicionar ou remover regras.",
       "fonte": "https://code.claude.com/docs/pt/permissions",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-seguranca-03",
@@ -412,7 +412,7 @@
       "resposta": false,
       "explicacao": "O acceptEdits aprova edições de arquivos e alguns comandos de sistema de arquivos, como mkdir, mv e cp, dentro do diretório de trabalho. Os demais comandos Bash, exceto os somente leitura, continuam pedindo aprovação.",
       "fonte": "https://code.claude.com/docs/pt/permission-modes",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f2-seguranca-04",
@@ -422,7 +422,7 @@
       "resposta": false,
       "explicacao": "Para comandos Bash, essa aprovação é permanente: o Claude Code salva a regra em .claude/settings.local.json e ela vale nas próximas sessões no mesmo repositório. A aprovação de edições de arquivos é que dura até o fim da sessão.",
       "fonte": "https://code.claude.com/docs/pt/permissions",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-conceitos-01",
@@ -432,7 +432,7 @@
       "resposta": true,
       "explicacao": "O CLAUDE.md guarda regras que valem sempre e carrega em toda sessão. Material de consulta, como um guia de estilo completo, fica em uma skill, que só carrega o conteúdo inteiro quando é usada.",
       "fonte": "https://code.claude.com/docs/pt/features-overview",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-conceitos-02",
@@ -442,7 +442,7 @@
       "resposta": false,
       "explicacao": "O MCP conecta o Claude a serviços externos, como Slack ou um banco de dados. Conhecimento e fluxos de trabalho, como um checklist de revisão de código, ficam em skills.",
       "fonte": "https://code.claude.com/docs/pt/features-overview",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-conceitos-03",
@@ -452,7 +452,7 @@
       "resposta": true,
       "explicacao": "No ambiente Cloud, o código roda em máquinas virtuais gerenciadas pela Anthropic ou em ambientes da própria organização, o que permite delegar tarefas e trabalhar em repositórios que não existem localmente.",
       "fonte": "https://code.claude.com/docs/pt/how-claude-code-works",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-conceitos-04",
@@ -462,7 +462,7 @@
       "resposta": false,
       "explicacao": "É o contrário: o opusplan usa o Opus no plan mode, para raciocínio complexo e decisões de arquitetura, e troca automaticamente para o Sonnet na execução e na geração de código.",
       "fonte": "https://code.claude.com/docs/pt/model-config",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-uso-01",
@@ -472,7 +472,7 @@
       "resposta": false,
       "explicacao": "Arquivos alterados somente por comandos Bash não são rastreados pelos checkpoints. Para revertê-los, use controle de versão, como o Git.",
       "fonte": "https://code.claude.com/docs/pt/checkpointing",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-uso-02",
@@ -482,7 +482,7 @@
       "resposta": true,
       "explicacao": "Sessões criadas com claude -p ou com o Agent SDK ficam fora do seletor de sessões e de claude --continue. Ainda assim, dá para retomá-las com claude --resume seguido do ID da sessão.",
       "fonte": "https://code.claude.com/docs/pt/sessions",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-uso-03",
@@ -492,7 +492,7 @@
       "resposta": true,
       "explicacao": "A flag --max-turns limita o número de turnos agênticos e vale para o print mode (-p). Sem ela, não há limite de turnos.",
       "fonte": "https://code.claude.com/docs/pt/cli-reference",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-uso-04",
@@ -502,7 +502,7 @@
       "resposta": false,
       "explicacao": "Ao retomar com claude --continue ou claude --resume, flags como --add-dir, --settings, --mcp-config e --allowedTools precisam ser passadas de novo, porque o Claude Code não as restaura.",
       "fonte": "https://code.claude.com/docs/pt/sessions",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-contexto-01",
@@ -512,7 +512,7 @@
       "resposta": false,
       "explicacao": "Os imports com @caminho ajudam a organizar, mas não reduzem o custo de contexto: os arquivos importados carregam junto com o CLAUDE.md que os importa. Para carregar instruções só quando relevantes, use regras com paths em .claude/rules.",
       "fonte": "https://code.claude.com/docs/pt/memory",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-contexto-02",
@@ -522,7 +522,7 @@
       "resposta": true,
       "explicacao": "O diretório de auto memory fica em ~/.claude/projects/, em uma pasta definida a partir do repositório git. Por isso, worktrees e subpastas do mesmo repositório usam as mesmas anotações.",
       "fonte": "https://code.claude.com/docs/pt/memory",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-contexto-03",
@@ -532,7 +532,7 @@
       "resposta": false,
       "explicacao": "O CLAUDE.md da raiz é relido do disco após a compactação. Regras com paths entram no histórico sob demanda e podem ser resumidas; só voltam quando um arquivo correspondente é usado. Para manter uma regra, tire o paths ou leve-a ao CLAUDE.md da raiz.",
       "fonte": "https://code.claude.com/docs/pt/context-window",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-contexto-04",
@@ -542,7 +542,7 @@
       "resposta": true,
       "explicacao": "Os arquivos CLAUDE.md das pastas acima do diretório de trabalho carregam na abertura. Os das subpastas carregam sob demanda, quando o Claude lê, cria ou edita outro arquivo naquela subpasta.",
       "fonte": "https://code.claude.com/docs/pt/memory",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-extensoes-01",
@@ -552,7 +552,7 @@
       "resposta": true,
       "explicacao": "O evento ocorre antes da execução da ferramenta, e o código de saída 2 impede que ela aconteça.",
       "fonte": "https://code.claude.com/docs/pt/hooks-guide",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-extensoes-02",
@@ -562,7 +562,7 @@
       "resposta": true,
       "explicacao": "Com --worktree (ou -w) e um nome, o worktree é criado por padrão dentro de .claude/worktrees/, em uma pasta com esse nome na raiz do repositório, e em um novo branch com o prefixo worktree- seguido do nome.",
       "fonte": "https://code.claude.com/docs/pt/worktrees",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-extensoes-03",
@@ -572,7 +572,7 @@
       "resposta": false,
       "explicacao": "O escopo local é o padrão, mas o servidor carrega só no projeto em que foi adicionado e fica privado para a pessoa, guardado em ~/.claude.json sob o caminho desse projeto.",
       "fonte": "https://code.claude.com/docs/pt/mcp",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-extensoes-04",
@@ -582,7 +582,7 @@
       "resposta": false,
       "explicacao": "Esse campo impede que o Claude carregue a skill automaticamente. A pessoa continua podendo acioná-la manualmente com /nome, o uso indicado para fluxos como deploy.",
       "fonte": "https://code.claude.com/docs/pt/skills",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-seguranca-01",
@@ -592,7 +592,7 @@
       "resposta": true,
       "explicacao": "As regras são avaliadas na ordem deny, ask e allow, e a especificidade não muda essa ordem. Uma regra allow não consegue abrir exceção em uma regra deny.",
       "fonte": "https://code.claude.com/docs/pt/permissions",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-seguranca-02",
@@ -602,7 +602,7 @@
       "resposta": false,
       "explicacao": "O arquivo local do projeto (.claude/settings.local.json) fica acima do compartilhado (.claude/settings.json) na precedência. A ordem, da maior para a menor, é: managed, linha de comando, projeto local, projeto compartilhado e usuário.",
       "fonte": "https://code.claude.com/docs/pt/settings",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-seguranca-03",
@@ -612,7 +612,7 @@
       "resposta": true,
       "explicacao": "O sandbox restringe os comandos de shell (Bash, PowerShell e Monitor) e os programas que eles iniciam. Read, Edit e Write rodam dentro do próprio Claude Code, e quem decide o que podem acessar são as regras de permissão e o modo.",
       "fonte": "https://code.claude.com/docs/pt/sandboxing",
-      "status": "rascunho"
+      "status": "aprovada"
     },
     {
       "id": "f3-seguranca-04",
@@ -622,7 +622,7 @@
       "resposta": false,
       "explicacao": "As regras deny bloqueiam em todos os modos, inclusive no bypassPermissions; o que perde efeito nesse modo são as regras allow. Ainda assim, ele pula a maioria das verificações e só deve ser usado em contêineres ou VMs isolados.",
       "fonte": "https://code.claude.com/docs/pt/permission-modes",
-      "status": "rascunho"
+      "status": "aprovada"
     }
   ]
 }
