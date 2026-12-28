@@ -227,6 +227,42 @@ describe('criarRegistro', () => {
     assert.deepEqual(enviados, [['e-1', 'e-2']]);
     assert.equal(progresso().filaEnvio.length, 2, 'a limpeza fica para a próxima visita');
   });
+
+  test('enviarAoSair não repete o mesmo lote quando visibilitychange e pagehide disparam juntos', async () => {
+    const fila = [eventoN(1)];
+    const { registro, enviados } = montar({
+      progressoInicial: { ...progressoNovo(() => 'p-1'), filaEnvio: fila },
+    });
+    registro.enviarAoSair();
+    registro.enviarAoSair();
+    await esperarFila();
+    assert.deepEqual(enviados, [['e-1']]);
+
+    registro.registrar('resposta', { tentativaId: 't-1' });
+    await esperarFila();
+    enviados.length = 0;
+    registro.enviarAoSair();
+    await esperarFila();
+    assert.equal(enviados.length, 0, 'a fila esvaziou com o envio normal');
+  });
+
+  test('enviarAoSair volta a enviar quando a fila muda', async () => {
+    // 1ª resposta: o envio ao sair; 2ª: o envio normal do novo evento falha e o mantém na fila.
+    const { registro, enviados, progresso } = montar({
+      respostas: [200, 503],
+      progressoInicial: { ...progressoNovo(() => 'p-1'), filaEnvio: [eventoN(1)] },
+    });
+    registro.enviarAoSair();
+    await esperarFila();
+    registro.registrar('resposta', { tentativaId: 't-1' });
+    await esperarFila();
+    assert.equal(progresso().filaEnvio.length, 2);
+    enviados.length = 0;
+    registro.enviarAoSair();
+    await esperarFila();
+    assert.equal(enviados.length, 1);
+    assert.equal(enviados[0].length, 2, 'o lote novo inclui o evento recém-criado');
+  });
 });
 
 describe('criarEnvioPorFetch', () => {

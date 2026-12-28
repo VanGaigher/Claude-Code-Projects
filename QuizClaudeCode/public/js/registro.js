@@ -122,6 +122,7 @@ export function criarRegistro({
   let enviando = false;
   let falhas = 0;
   let timer = null;
+  let ultimoLoteAoSair = '';
 
   function cancelarEspera() {
     if (timer !== null) cancelar(timer);
@@ -170,10 +171,17 @@ export function criarRegistro({
 
     enviar,
 
-    /** No pagehide: envia o próximo lote sem esperar a resposta. A fila só é limpa na próxima visita. */
+    /**
+     * Ao esconder ou fechar a página: envia o próximo lote sem esperar a resposta.
+     * A fila só é limpa na próxima visita. Ao fechar a aba, visibilitychange e pagehide
+     * disparam juntos: o mesmo lote não é enviado duas vezes seguidas.
+     */
     enviarAoSair() {
       const lote = proximoLote(obterProgresso().filaEnvio);
-      if (lote.length > 0) enviarLote(lote).catch(() => {});
+      const chave = lote.map((evento) => evento.id).join(',');
+      if (lote.length === 0 || chave === ultimoLoteAoSair) return;
+      ultimoLoteAoSair = chave;
+      enviarLote(lote).catch(() => {});
     },
 
     /** Volta a conexão: tenta logo, sem esperar o fim da espera crescente. */

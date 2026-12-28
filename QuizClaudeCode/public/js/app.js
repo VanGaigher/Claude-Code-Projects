@@ -18,7 +18,7 @@ import {
   indexarPerguntas,
 } from './quiz.js';
 import { nivelAlcancado, resultadoPorTema } from './diagnostico.js';
-import { criarArmazenamento, carregar, salvar, recomecar } from './storage.js';
+import { CHAVE, criarArmazenamento, carregar, salvar, recomecar } from './storage.js';
 import { criarRegistro, criarEnvioPorFetch, dispositivoPorLargura } from './registro.js';
 import { mostrar, formatarData, telaInicio, telaPergunta, telaResultado, telaDiagnostico, telaErro } from './ui.js';
 
@@ -80,6 +80,10 @@ async function iniciar() {
     log: (mensagem) => console.warn(mensagem),
   });
   const registrar = (tipo, campos) => registro.registrar(tipo, campos);
+  // No celular, a aba costuma ser fechada pelo sistema sem pagehide: visibilitychange é o sinal confiável.
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') registro.enviarAoSair();
+  });
   window.addEventListener('pagehide', () => registro.enviarAoSair());
   window.addEventListener('online', () => registro.retomar());
 
@@ -257,4 +261,29 @@ async function iniciar() {
   else irParaInicio(false);
 }
 
-iniciar();
+// Equivalente a um error boundary: um erro inesperado mostra a tela de erro em vez de travar a tela.
+let falhou = false;
+function falhaInesperada(erro) {
+  console.error(erro);
+  if (falhou) return;
+  falhou = true;
+  const apagarProgresso = () => {
+    try {
+      window.localStorage.removeItem(CHAVE);
+    } catch {
+      // Sem localStorage não há progresso salvo para apagar.
+    }
+    window.location.reload();
+  };
+  mostrar(
+    document.getElementById('conteudo'),
+    telaErro('Algo deu errado. Tente de novo; se o erro continuar, apague o progresso salvo neste navegador.', { apagarProgresso }),
+  );
+}
+
+// Só erros dos scripts do próprio quiz: extensões do navegador não derrubam a tela.
+window.addEventListener('error', (evento) => {
+  if (evento.filename?.startsWith(window.location.origin)) falhaInesperada(evento.error ?? evento.message);
+});
+
+iniciar().catch(falhaInesperada);

@@ -485,14 +485,23 @@ export function telaDiagnostico(modelo, acoes) {
   };
 }
 
-/** Tela de erro ao carregar as perguntas. */
-export function telaErro(mensagem) {
+/**
+ * Tela de erro: falha ao carregar as perguntas ou erro inesperado.
+ * @param {string} mensagem
+ * @param {object} [acoes] { apagarProgresso?: () => void } oferece apagar o progresso salvo
+ */
+export function telaErro(mensagem, acoes = {}) {
   return {
     titulo: 'Erro',
     conteudo: [
       el('h1', { 'data-foco': true, tabindex: -1 }, 'Não foi possível abrir o quiz'),
       el('p', { class: 'aviso aviso-alerta', texto: mensagem }),
-      botao('Tentar de novo', () => window.location.reload(), 'principal'),
+      el(
+        'div',
+        { class: 'acoes-resultado' },
+        botao('Tentar de novo', () => window.location.reload(), 'principal'),
+        acoes.apagarProgresso ? botao('Apagar o progresso e recomeçar', acoes.apagarProgresso, 'discreto') : null,
+      ),
     ],
   };
 }
