@@ -5,7 +5,7 @@
 // Uso: npm run dev (porta 3000; outra porta com PORT=4000 npm run dev)
 
 import { createServer } from 'node:http';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { readFile, stat } from 'node:fs/promises';
 import { extname, join, normalize, resolve, sep } from 'node:path';
 import { Readable } from 'node:stream';
@@ -29,13 +29,11 @@ const TIPOS = {
   '.webmanifest': 'application/manifest+json',
 };
 
-// Mesmos headers que o vercel.json vai definir (PRD, seção 6.7).
-export const HEADERS_SEGURANCA = {
-  'Content-Security-Policy':
-    "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
-  'X-Content-Type-Options': 'nosniff',
-  'Referrer-Policy': 'strict-origin-when-cross-origin',
-};
+// Os headers de segurança vêm do vercel.json (PRD, seção 6.7), a mesma configuração da produção.
+const vercel = JSON.parse(readFileSync(fileURLToPath(new URL('../vercel.json', import.meta.url)), 'utf8'));
+const HEADERS_SEGURANCA = Object.fromEntries(
+  vercel.headers.find((regra) => regra.source === '/(.*)').headers.map(({ key, value }) => [key, value]),
+);
 
 function responder(res, status, corpo, tipo = 'text/plain; charset=utf-8') {
   res.writeHead(status, { 'Content-Type': tipo, 'Cache-Control': 'no-store', ...HEADERS_SEGURANCA });

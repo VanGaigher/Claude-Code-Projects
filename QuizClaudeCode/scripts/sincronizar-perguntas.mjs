@@ -1,13 +1,33 @@
 // Copia o banco de perguntas para a tabela perguntas do Supabase (upsert pelo ID).
 // Perguntas que saíram do JSON ficam com status "removida", para as views manterem o histórico.
-// Uso: npm run sincronizar-perguntas
-// Fora de QUIZ_AMBIENTE=desenvolvimento, exige a flag --producao, para não alterar a produção por engano.
+// Uso:
+//   npm run sincronizar-perguntas                  desenvolvimento: lê o .env.local e exige QUIZ_AMBIENTE=desenvolvimento
+//   npm run sincronizar-perguntas -- --producao    produção: lê só o .env.producao.local (nunca o .env.local)
+//                                                  e exige as 60 perguntas aprovadas
 
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { configuracaoDoAmbiente, criarClienteSupabase } from '../lib/supabase.js';
 import { validarBanco } from './validar-perguntas.mjs';
+
+/**
+ * Escolhe o ambiente e o arquivo de credenciais. Com --producao, o .env.local (de
+ * desenvolvimento) nunca é lido, para a produção não herdar dele as credenciais nem o
+ * QUIZ_AMBIENTE=desenvolvimento.
+ * @returns {{ producao: boolean, arquivoEnv: string }}
+ */
+export function opcoesDeExecucao(argv) {
+  return argv.includes('--producao')
+    ? { producao: true, arquivoEnv: '.env.producao.local' }
+    : { producao: false, arquivoEnv: '.env.local' };
+}
+
+/** Sem --producao, só roda com QUIZ_AMBIENTE=desenvolvimento. Devolve a mensagem de erro ou null. */
+export function erroDeAmbiente(producao, quizAmbiente) {
+  if (producao || quizAmbiente === 'desenvolvimento') return null;
+  return 'QUIZ_AMBIENTE não é "desenvolvimento". Para sincronizar a produção, coloque as credenciais dela no .env.producao.local e rode: npm run sincronizar-perguntas -- --producao';
+}
 
 /**
  * Calcula o que gravar.
@@ -35,19 +55,21 @@ export function planejarSincronizacao(banco, existentes, agora) {
 }
 
 async function executar() {
-  const arquivoEnv = fileURLToPath(new URL('../.env.local', import.meta.url));
-  if (existsSync(arquivoEnv)) process.loadEnvFile(arquivoEnv);
+  const { producao, arquivoEnv } = opcoesDeExecucao(process.argv);
+  const caminhoEnv = fileURLToPath(new URL(`../${arquivoEnv}`, import.meta.url));
+  if (existsSync(caminhoEnv)) process.loadEnvFile(caminhoEnv);
+  const erro = erroDeAmbiente(producao, process.env.QUIZ_AMBIENTE);
+  if (erro) {
+    console.error(erro);
+    process.exit(1);
+  }
 
   const configuracao = configuracaoDoAmbiente();
   if (!configuracao) {
-    console.error('Faltam SUPABASE_URL e SUPABASE_SECRET_KEY (no .env.local ou no ambiente).');
+    console.error(`Faltam SUPABASE_URL e SUPABASE_SECRET_KEY (no ${arquivoEnv} ou no ambiente).`);
     process.exit(1);
   }
-  const desenvolvimento = process.env.QUIZ_AMBIENTE === 'desenvolvimento';
-  if (!desenvolvimento && !process.argv.includes('--producao')) {
-    console.error('QUIZ_AMBIENTE não é "desenvolvimento". Para sincronizar a produção, rode de novo com: npm run sincronizar-perguntas -- --producao');
-    process.exit(1);
-  }
+  const desenvolvimento = !producao;
 
   const banco = JSON.parse(readFileSync(new URL('../public/data/perguntas.json', import.meta.url), 'utf8'));
   const erros = validarBanco(banco, { publicacao: !desenvolvimento });
