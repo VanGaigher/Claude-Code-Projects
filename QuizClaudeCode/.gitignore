@@ -1,0 +1,11 @@
+# Variáveis de ambiente com credenciais
+.env
+.env.local
+.env.*.local
+
+# Ferramentas
+node_modules/
+.vercel/
+
+# Sistema
+.DS_Store
